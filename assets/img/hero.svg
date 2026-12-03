@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 480"><defs>
+<linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB400"/><stop offset=".55" stop-color="#FF4F6D"/><stop offset="1" stop-color="#6C4DFF"/></linearGradient>
+<style>.fl{animation:fl 5s ease-in-out infinite}.fl2{animation:fl 6s ease-in-out -2s infinite}.dash{stroke-dasharray:6 10;animation:d 1.6s linear infinite}.pulse{transform-box:fill-box;transform-origin:center;animation:p 2.4s ease-out infinite}@keyframes fl{50%{transform:translateY(-14px)}}@keyframes d{to{stroke-dashoffset:-32}}@keyframes p{0%{transform:scale(1);opacity:.7}100%{transform:scale(3);opacity:0}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style></defs>
+<g fill="none" stroke="#14123A" stroke-opacity=".35" stroke-width="2.5" class="dash"><path d="M70 330Q200 120 330 200"/><path d="M330 200Q430 140 490 250"/><path d="M490 250Q420 400 250 400"/><path d="M250 400Q150 400 70 330"/></g>
+<g fill="#14123A"><circle cx="70" cy="330" r="7"/><circle cx="330" cy="200" r="7"/><circle cx="490" cy="250" r="7"/><circle cx="250" cy="400" r="7"/></g>
+<g fill="#00A88F"><circle class="pulse" cx="70" cy="330" r="7"/><circle class="pulse" cx="490" cy="250" r="7" style="animation-delay:1s"/></g>
+<g class="fl"><rect x="130" y="110" width="320" height="200" rx="26" fill="url(#c)"/><rect x="130" y="110" width="320" height="200" rx="26" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2"/>
+<rect x="164" y="150" width="46" height="34" rx="8" fill="#fff" fill-opacity=".85"/><path d="M164 167h46M187 150v34" stroke="#14123A" stroke-opacity=".4"/>
+<text x="164" y="250" font-family="Bricolage Grotesque,Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#fff" letter-spacing="3">4821  ••••  ••••  2026</text>
+<text x="164" y="285" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#fff" fill-opacity=".9">PAY BY ASIA</text>
+<g transform="translate(380 150)" fill="#fff" fill-opacity=".9"><circle cx="0" cy="12" r="16" fill-opacity=".6"/><circle cx="22" cy="12" r="16" fill-opacity=".6"/></g></g>
+<g class="fl2"><circle cx="440" cy="90" r="30" fill="#FFB400"/><text x="440" y="99" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="800" fill="#14123A">¥</text></g>
+<g class="fl"><circle cx="90" cy="150" r="26" fill="#00A88F"/><text x="90" y="159" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="800" fill="#fff">৳</text></g>
+<g class="fl2"><circle cx="500" cy="370" r="28" fill="#6C4DFF"/><text x="500" y="379" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="800" fill="#fff">₹</text></g>
+<g class="fl"><circle cx="300" cy="430" r="22" fill="#FF4F6D"/><text x="300" y="438" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="800" fill="#fff">$</text></g>
+</svg>
